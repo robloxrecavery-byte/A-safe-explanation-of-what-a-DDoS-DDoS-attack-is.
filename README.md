@@ -8,4 +8,5 @@ pip install aiohttp uvloop
 над всем этим работала kriferteam кодера отдельное спасибо!
 обязательно нужна библиотека python (pkg install python)
 # КАК СКАЧАТЬ?
-pip install git and git clone 
+pip install git 
+git clone https://github.com/robloxrecavery-byte/A-safe-explanation-of-what-a-DDoS-DDoS-attack-is./
